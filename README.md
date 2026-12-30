@@ -8,7 +8,7 @@ I build and customize Odoo modules in Python and XML, and I ship Flutter apps.
 
 ## 🧰 Skills
 
-- 🧩 **ERP** — Odoo 17: custom modules, views, reports, access rules, automated actions
+- 🧩 **ERP** — Odoo 17–20: custom modules, views, reports, access rules, automated actions
 - 🐍 **Backend** — Python, PostgreSQL, REST APIs
 - 📱 **Mobile** — Flutter, Dart, Firebase
 - 🌐 **Web** — JavaScript, XML, HTML/CSS, Cloudflare Workers
