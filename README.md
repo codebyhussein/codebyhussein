@@ -1,14 +1,18 @@
 # 👋 Hussein Salah
 
-**Odoo developer in Cairo.** I build and customize Odoo modules in Python and XML, and I ship Flutter apps.
+**Software Engineer | Odoo Developer** · Cairo, Egypt
+
+I build and customize Odoo modules in Python and XML, and I ship Flutter apps.
 
 🟢 Open to Odoo developer roles · 📫 [husseinsalah2528@gmail.com](mailto:husseinsalah2528@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/hussein-salah-065662226)
 
-## 🛠️ What I do
+## 🧰 Skills
 
-- **Odoo** — custom modules, views, reports, access rules and REST APIs on Odoo 17
-- **Python + PostgreSQL** — business logic, integrations, data models
-- **Flutter + Dart** — mobile apps wired to REST APIs and Firebase
+- 🧩 **ERP** — Odoo 17: custom modules, views, reports, access rules, automated actions
+- 🐍 **Backend** — Python, PostgreSQL, REST APIs
+- 📱 **Mobile** — Flutter, Dart, Firebase
+- 🌐 **Web** — JavaScript, XML, HTML/CSS, Cloudflare Workers
+- 🛠️ **Tools** — Git, GitHub, Linux
 
 ## 🚀 Selected work
 
